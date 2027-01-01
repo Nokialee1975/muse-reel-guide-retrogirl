@@ -5,6 +5,7 @@
 <h1>初心者🔰向け｜レトロガール歌唱MVガイド（Muse版）</h1>
 <p class="lead" id="lead"></p>
 <a class="appbtn" href="https://muse.ai" target="_blank" rel="noopener">Muse を開く</a>
+<p style="margin-top:10px;font-size:14px">Muse紹介コード：<strong id="invite-code">YHSDY8</strong> <button class="btn sub" id="copy-invite" type="button" style="display:inline-block;width:auto;padding:6px 14px;margin:0">紹介コードをコピー</button> <span style="color:#55504a">紹介コードを使うと、トークンがもらえる場合があります。</span></p>
 <div class="tabs" id="tabs"></div>
 <section id="sample-sec" style="display:none"><h2>動画サンプル</h2><div id="sample"></div></section>
 <section><h2>① 手順</h2>
@@ -57,5 +58,6 @@ $('make').onclick=()=>{const a=$('f-account').value.trim();$('instruction').text
 async function copy(id,btn){await navigator.clipboard.writeText($(id).textContent);btn.textContent='コピーしました';}
 $('copy-img1').onclick=e=>copy('img1',e.target);$('copy-img2').onclick=e=>copy('img2',e.target);
 $('copy-inst').onclick=e=>copy('instruction',e.target);$('copy-cap').onclick=e=>copy('caption',e.target);
+$('copy-invite').onclick=e=>copy('invite-code',e.target);
 setEra('1969');
 </script></body></html>
