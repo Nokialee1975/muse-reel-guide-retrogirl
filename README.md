@@ -14,6 +14,8 @@ Muse への**指示文を作る**初心者向けツールです。年代を選�
 
 動画サンプル（1990年代ヒップホップダンス）：https://www.instagram.com/reel/DhkgDTzSD8v/
 
+動画サンプル2（1990年代ヒップホップダンス）：https://www.instagram.com/reel/Dhk2dg7TIo0/
+
 Muse紹介コード：YHSDY8（`index.html` でコピーできます） 紹介コードを使うと、トークンがもらえる場合があります。
 
 ### 使い方（読者）
