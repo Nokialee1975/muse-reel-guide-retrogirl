@@ -27,7 +27,7 @@
 <button class="btn sub" id="copy-img2" type="button">画像プロンプト②をコピー</button>
 <a class="btn ghost" href="https://muse.ai" target="_blank" rel="noopener">Muse に移動（写真と一緒に貼ってください）</a>
 <p class="note">2枚を確認して、気に食わなかったらその画像だけもう一回やり直してください。</p></section>
-<section id="era-sec" style="display:none"><h2>年代ごとの画像プロンプト（15枚）</h2><p>画像生成が多い作り方です。年代のボタンを押すと、その年代のプロンプトに切り替わります。1つずつコピーして、本人写真と一緒に Muse に貼ってください。顔の大きさ・位置・傾きは15枚ともそろえます。</p><div class="era-tabs" id="era-tabs"></div><h3 id="era-title" style="font-size:15px;margin-top:14px"></h3><div class="outbox" id="era-prompt"></div><button class="btn sub" id="copy-era" type="button">この年代のプロンプトをコピー</button></section>
+<section id="era-sec" style="display:none"><h2>② 年代ごとの画像プロンプト（15枚）</h2><p>画像生成が多い作り方です。年代のボタンを押すと、その年代のプロンプトに切り替わります。1つずつコピーして、本人写真と一緒に Muse に貼ってください。顔の大きさ・位置・傾きは15枚ともそろえます。</p><div class="era-tabs" id="era-tabs"></div><h3 id="era-title" style="font-size:15px;margin-top:14px"></h3><div class="outbox" id="era-prompt"></div><button class="btn sub" id="copy-era" type="button">この年代のプロンプトをコピー</button></section>
 <section id="video-sec"><h2>③ 動画プロンプト</h2><p id="video-desc">ファーストフレーム全身を最初のフレームに、顔面アップを顔参照にして、動画プロンプトと一緒に Muse に貼ってください。曲は用意しなくていいです。</p>
 <button class="btn" id="make" type="button">動画プロンプトを作成</button>
 <div class="outbox" id="instruction">「動画プロンプトを作成」を押すと、ここに Muse への動画プロンプトが出ます。</div>
@@ -61,7 +61,7 @@ $('f-account').addEventListener('input',()=>{localStorage.setItem('f-account',$(
 $('make').onclick=()=>{const a=$('f-account').value.trim();$('instruction').textContent=(a?'インスタのアカウント：'+a+'\n':'')+DATA[cur].prompt;};
 async function copy(id,btn){await navigator.clipboard.writeText($(id).textContent);btn.textContent='コピーしました';}
 $('copy-img1').onclick=e=>copy('img1',e.target);$('copy-img2').onclick=e=>copy('img2',e.target);
-$('copy-inst').onclick=e=>copy('instruction',e.target);$('copy-cap').onclick=e=>copy('caption',e.target);
+$('copy-inst').onclick=e=>{if($('instruction').textContent.startsWith('「動画プロンプトを作成」'))$('make').onclick();copy('instruction',e.target);};$('copy-cap').onclick=e=>copy('caption',e.target);
 $('copy-invite').onclick=e=>copy('invite-code',e.target);
 setEra('1969');
 </script></body></html>
