@@ -11,6 +11,10 @@ Muse への**指示文を作る**初心者向けツールです。年代を選�
 - レトロガール喫茶（写真と部屋）（BPM72・1拍0.83秒・1小節3.33秒、歌詞・台詞なし）
 - レトロガール年代順モーフィング（静止画15枚×2秒＝30秒。画像生成が多い作り方）
 
+動画サンプル（1969）：https://www.instagram.com/reel/DhpQMalPzqe/
+
+動画サンプル（1972）：https://www.instagram.com/reel/DhopeiMvOcb/
+
 動画サンプル（1988）：https://www.instagram.com/reel/Dho1mwtPu_v/
 
 動画サンプル（喫茶）：https://www.instagram.com/reel/DhkgDTzSD8v/
