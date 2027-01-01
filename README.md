@@ -13,11 +13,15 @@ Muse への**指示文を作る**初心者向けツールです。年代を選�
 
 動画サンプル（1988）：https://www.instagram.com/reel/Dho1mwtPu_v/
 
-動画サンプル（1990年代ヒップホップダンス）：https://www.instagram.com/reel/DhkgDTzSD8v/
+動画サンプル1（90年代ヒップホップダンス1）：https://www.instagram.com/reel/DhkgDTzSD8v/
 
-動画サンプル2（1990年代ヒップホップダンス）：https://www.instagram.com/reel/Dhk2dg7TIo0/
+動画サンプル2（90年代ヒップホップダンス2）：https://www.instagram.com/reel/Dhk2dg7TIo0/
 
-動画サンプル3（1990年代ヒップホップダンス）：https://www.instagram.com/reel/Dhm0wQWzTs9/
+動画サンプル3（90年代ヒップホップダンス3）：https://www.instagram.com/reel/Dhm0wQWzTs9/
+
+動画サンプル4（90年代ヒップホップダンス4）：https://www.instagram.com/reel/DhnrF22zMXx/
+
+1990年代タブでは、各動画サンプルの下にそのサンプル用の動画プロンプトをコピーできる形で付けています。
 
 動画サンプル（モーフィング）：https://www.instagram.com/reel/DhmQmuQJyPG/
 
